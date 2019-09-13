@@ -1,6 +1,0 @@
-- Download, install and launch the latest [Leap Motion Orion SDK](https://developer.leapmotion.com/orion)
-- Plug in your Leap Motion
-- Verify that the connection is successful by checking if the Leap Motion icon on the task bar is green
-- Download the latest release of Reach from [here](https://github.com/NiccoloGranieri/Reach/releases)
-- Launch the app and check that when the hands are placed in the Leap Motion's detection area, the two green LEDs light up accordingly
-- Enjoy!
