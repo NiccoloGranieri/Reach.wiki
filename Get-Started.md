@@ -1,4 +1,4 @@
-- Download, install and launch the [Leap Motion Orion SDK v3](https://developer.leapmotion.com/orion)
+- Download, install and launch the [Leap Motion Orion SDK v3](https://developer.leapmotion.com/releases/leap-motion-orion-321-39frn-3b659)
 - Plug in your Leap Motion
 - Verify that the connection is successful by checking if the Leap Motion icon on the task bar is green
 - Download the latest release of Reach from [here](https://github.com/NiccoloGranieri/Reach/releases)
